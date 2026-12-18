@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1400" height="408" viewBox="0 0 700 204" role="img" aria-labelledby="title">
+  <title id="title">Gabriel Abi-Acl · Sistemas agênticos e automação · Belo Horizonte, BR</title>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif }
+    .place { font: 600 11px Consolas, "Liberation Mono", monospace; letter-spacing: 1.1px }
+    .name { font-weight: 600; font-size: 45px; letter-spacing: -2.35px }
+    .role { font-size: 17px; letter-spacing: -.25px }
+    @media (max-width: 540px) {
+      .place { font-size: 18px; letter-spacing: 1px; transform: translate(7px,-12px) }
+      .pin { transform: translate(0,-16px) scale(1.42) }
+      .name { font-size: 55px; letter-spacing: -2.6px }
+      .role { font-size: 24px; transform: translateY(11px) }
+      .waves { transform: translateX(47px) }
+    }
+    .beam, .trail { animation: flow var(--period) linear var(--phase) infinite }
+    .trail { animation-name: tail }
+    @keyframes flow {
+      0% { stroke-dashoffset: 0; opacity: 0 }
+      9%, 88% { opacity: 1 }
+      100% { stroke-dashoffset: -1000; opacity: 0 }
+    }
+    @keyframes tail {
+      0% { stroke-dashoffset: 88; opacity: 0 }
+      12%, 87% { opacity: .65 }
+      100% { stroke-dashoffset: -912; opacity: 0 }
+    }
+    #static:target ~ g .beam, #static:target ~ g .trail { animation: none }
+    @media (prefers-reduced-motion: reduce) {
+      .beam, .trail { animation: none }
+    }
+  </style>
+  <defs id="static">
+    <clipPath id="canvas"><rect width="700" height="204" rx="9"/></clipPath>
+    <radialGradient id="ink" cx=".85" cy=".36" r=".54" gradientTransform="translate(0 -.439) scale(1 2.22)">
+      <stop stop-color="#102f40"/><stop offset=".53" stop-color="#0a1b28"/><stop offset="1" stop-color="#091019"/>
+    </radialGradient>
+    <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".75" fill="#98c2de" opacity=".27"/></pattern>
+    <linearGradient id="fade"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".26" stop-color="#fff"/></linearGradient>
+    <linearGradient id="faint" x2="1" y2=".25"><stop stop-color="#fff" stop-opacity=".25"/><stop offset=".28" stop-color="#fff" stop-opacity="0"/><stop offset=".76" stop-color="#fff"/></linearGradient>
+    <mask id="grid"><rect width="700" height="204" fill="url(#faint)"/></mask>
+    <mask id="rise"><rect width="438" height="214" y="-2" fill="url(#fade)"/></mask>
+    <linearGradient id="aqua" x1="0" x2="1" y1=".7" y2=".35">
+      <stop stop-color="#5488ff"/><stop offset=".27" stop-color="#64adff"/><stop offset=".51" stop-color="#4ae9ec"/><stop offset=".8" stop-color="#6ef6c2"/><stop offset="1" stop-color="#daff99"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" x2="1" y1=".2" y2=".7">
+      <stop stop-color="#7d7fff"/><stop offset=".44" stop-color="#6a86f6"/><stop offset=".68" stop-color="#55bcf0"/><stop offset="1" stop-color="#9aeef4"/>
+    </linearGradient>
+    <path id="r0-0" pathLength="1000" d="M-24 204 C130 159 107 -20 225 28 S330 261 475 10"/>
+    <path id="r0-18" pathLength="1000" d="M-24 183.37 C130 184.02 107 3.27 225 55.22 S330 196.46 475 20.98"/>
+    <path id="r0-41" pathLength="1000" d="M-24 157 C130 216 107 33 225 90 S330 114 475 35"/>
+    <path id="r1-0" pathLength="1000" d="M-15 142 C141 245 173 65 257 74 S343 -62 469 66"/>
+    <path id="r1-18" pathLength="1000" d="M-15 178 C141 210.76 173 143.15 257 106.49 S343 1.22 469 30.88"/>
+    <path id="r1-41" pathLength="1000" d="M-15 224 C141 167 173 243 257 148 S343 82 469 -14"/>
+  </defs>
+  <g clip-path="url(#canvas)">
+    <rect width="700" height="204" fill="url(#ink)"/>
+    <rect width="700" height="204" fill="url(#dots)" mask="url(#grid)"/>
+    <g class="waves">
+    <g transform="translate(287 -1) scale(.98)" mask="url(#rise)" fill="none" stroke-width=".7" stroke-linecap="round">
+      <use xlink:href="#r0-0" stroke="url(#blue)" stroke-width="1.03" opacity=".85"/>
+      <path d="M-24 202.85 C130 160.39 107 -18.71 225 29.51 S330 257.41 475 10.61" stroke="url(#blue)" opacity="0.48"/>
+      <path d="M-24 201.71 C130 161.78 107 -17.41 225 31.02 S330 253.83 475 11.22" stroke="url(#blue)" opacity="0.47"/>
+      <path d="M-24 200.56 C130 163.17 107 -16.12 225 32.54 S330 250.24 475 11.83" stroke="url(#blue)" opacity="0.46"/>
+      <path d="M-24 199.41 C130 164.56 107 -14.83 225 34.05 S330 246.66 475 12.44" stroke="url(#blue)" opacity="0.45"/>
+      <path d="M-24 198.27 C130 165.95 107 -13.54 225 35.56 S330 243.07 475 13.05" stroke="url(#blue)" opacity="0.43"/>
+      <path d="M-24 197.12 C130 167.34 107 -12.24 225 37.07 S330 239.49 475 13.66" stroke="url(#blue)" opacity="0.41"/>
+      <path d="M-24 195.98 C130 168.73 107 -10.95 225 38.59 S330 235.9 475 14.27" stroke="url(#blue)" opacity="0.39"/>
+      <path d="M-24 194.83 C130 170.12 107 -9.66 225 40.1 S330 232.32 475 14.88" stroke="url(#blue)" opacity="0.36"/>
+      <path d="M-24 193.68 C130 171.51 107 -8.37 225 41.61 S330 228.73 475 15.49" stroke="url(#blue)" opacity="0.33"/>
+      <path d="M-24 192.54 C130 172.9 107 -7.07 225 43.12 S330 225.15 475 16.1" stroke="url(#blue)" opacity="0.31"/>
+      <path d="M-24 191.39 C130 174.29 107 -5.78 225 44.63 S330 221.56 475 16.71" stroke="url(#blue)" opacity="0.28"/>
+      <path d="M-24 190.24 C130 175.68 107 -4.49 225 46.15 S330 217.98 475 17.32" stroke="url(#blue)" opacity="0.25"/>
+      <path d="M-24 189.1 C130 177.07 107 -3.2 225 47.66 S330 214.39 475 17.93" stroke="url(#blue)" opacity="0.23"/>
+      <path d="M-24 187.95 C130 178.46 107 -1.9 225 49.17 S330 210.8 475 18.54" stroke="url(#blue)" opacity="0.2"/>
+      <path d="M-24 186.8 C130 179.85 107 -0.61 225 50.68 S330 207.22 475 19.15" stroke="url(#blue)" opacity="0.18"/>
+      <path d="M-24 185.66 C130 181.24 107 0.68 225 52.2 S330 203.63 475 19.76" stroke="url(#blue)" opacity="0.16"/>
+      <path d="M-24 184.51 C130 182.63 107 1.98 225 53.71 S330 200.05 475 20.37" stroke="url(#blue)" opacity="0.15"/>
+      <use xlink:href="#r0-18" stroke="url(#blue)" stroke-width="1.03" opacity=".85"/>
+      <path d="M-24 182.22 C130 185.41 107 4.56 225 56.73 S330 192.88 475 21.59" stroke="url(#blue)" opacity="0.12"/>
+      <path d="M-24 181.07 C130 186.8 107 5.85 225 58.24 S330 189.29 475 22.2" stroke="url(#blue)" opacity="0.12"/>
+      <path d="M-24 179.93 C130 188.2 107 7.15 225 59.76 S330 185.71 475 22.8" stroke="url(#blue)" opacity="0.12"/>
+      <path d="M-24 178.78 C130 189.59 107 8.44 225 61.27 S330 182.12 475 23.41" stroke="url(#blue)" opacity="0.12"/>
+      <path d="M-24 177.63 C130 190.98 107 9.73 225 62.78 S330 178.54 475 24.02" stroke="url(#blue)" opacity="0.13"/>
+      <path d="M-24 176.49 C130 192.37 107 11.02 225 64.29 S330 174.95 475 24.63" stroke="url(#blue)" opacity="0.15"/>
+      <path d="M-24 175.34 C130 193.76 107 12.32 225 65.8 S330 171.37 475 25.24" stroke="url(#blue)" opacity="0.16"/>
+      <path d="M-24 174.2 C130 195.15 107 13.61 225 67.32 S330 167.78 475 25.85" stroke="url(#blue)" opacity="0.18"/>
+      <path d="M-24 173.05 C130 196.54 107 14.9 225 68.83 S330 164.2 475 26.46" stroke="url(#blue)" opacity="0.2"/>
+      <path d="M-24 171.9 C130 197.93 107 16.2 225 70.34 S330 160.61 475 27.07" stroke="url(#blue)" opacity="0.23"/>
+      <path d="M-24 170.76 C130 199.32 107 17.49 225 71.85 S330 157.02 475 27.68" stroke="url(#blue)" opacity="0.25"/>
+      <path d="M-24 169.61 C130 200.71 107 18.78 225 73.37 S330 153.44 475 28.29" stroke="url(#blue)" opacity="0.28"/>
+      <path d="M-24 168.46 C130 202.1 107 20.07 225 74.88 S330 149.85 475 28.9" stroke="url(#blue)" opacity="0.31"/>
+      <path d="M-24 167.32 C130 203.49 107 21.37 225 76.39 S330 146.27 475 29.51" stroke="url(#blue)" opacity="0.33"/>
+      <path d="M-24 166.17 C130 204.88 107 22.66 225 77.9 S330 142.68 475 30.12" stroke="url(#blue)" opacity="0.36"/>
+      <path d="M-24 165.02 C130 206.27 107 23.95 225 79.41 S330 139.1 475 30.73" stroke="url(#blue)" opacity="0.39"/>
+      <path d="M-24 163.88 C130 207.66 107 25.24 225 80.93 S330 135.51 475 31.34" stroke="url(#blue)" opacity="0.41"/>
+      <path d="M-24 162.73 C130 209.05 107 26.54 225 82.44 S330 131.93 475 31.95" stroke="url(#blue)" opacity="0.43"/>
+      <path d="M-24 161.59 C130 210.44 107 27.83 225 83.95 S330 128.34 475 32.56" stroke="url(#blue)" opacity="0.45"/>
+      <path d="M-24 160.44 C130 211.83 107 29.12 225 85.46 S330 124.76 475 33.17" stroke="url(#blue)" opacity="0.46"/>
+      <path d="M-24 159.29 C130 213.22 107 30.41 225 86.98 S330 121.17 475 33.78" stroke="url(#blue)" opacity="0.47"/>
+      <path d="M-24 158.15 C130 214.61 107 31.71 225 88.49 S330 117.59 475 34.39" stroke="url(#blue)" opacity="0.48"/>
+      <use xlink:href="#r0-41" stroke="url(#blue)" stroke-width="1.03" opacity=".85"/>
+      <use xlink:href="#r1-0" stroke="url(#aqua)" stroke-width="1.03" opacity=".85"/>
+      <path d="M-15 144 C141 243.1 173 69.34 257 75.8 S343 -58.49 469 64.05" stroke="url(#aqua)" opacity="0.67"/>
+      <path d="M-15 146 C141 241.2 173 73.68 257 77.61 S343 -54.98 469 62.1" stroke="url(#aqua)" opacity="0.66"/>
+      <path d="M-15 148 C141 239.29 173 78.02 257 79.41 S343 -51.46 469 60.15" stroke="url(#aqua)" opacity="0.64"/>
+      <path d="M-15 150 C141 237.39 173 82.37 257 81.22 S343 -47.95 469 58.2" stroke="url(#aqua)" opacity="0.62"/>
+      <path d="M-15 152 C141 235.49 173 86.71 257 83.02 S343 -44.44 469 56.24" stroke="url(#aqua)" opacity="0.6"/>
+      <path d="M-15 154 C141 233.59 173 91.05 257 84.83 S343 -40.93 469 54.29" stroke="url(#aqua)" opacity="0.57"/>
+      <path d="M-15 156 C141 231.68 173 95.39 257 86.63 S343 -37.41 469 52.34" stroke="url(#aqua)" opacity="0.54"/>
+      <path d="M-15 158 C141 229.78 173 99.73 257 88.44 S343 -33.9 469 50.39" stroke="url(#aqua)" opacity="0.5"/>
+      <path d="M-15 160 C141 227.88 173 104.07 257 90.24 S343 -30.39 469 48.44" stroke="url(#aqua)" opacity="0.47"/>
+      <path d="M-15 162 C141 225.98 173 108.41 257 92.05 S343 -26.88 469 46.49" stroke="url(#aqua)" opacity="0.43"/>
+      <path d="M-15 164 C141 224.07 173 112.76 257 93.85 S343 -23.37 469 44.54" stroke="url(#aqua)" opacity="0.39"/>
+      <path d="M-15 166 C141 222.17 173 117.1 257 95.66 S343 -19.85 469 42.59" stroke="url(#aqua)" opacity="0.35"/>
+      <path d="M-15 168 C141 220.27 173 121.44 257 97.46 S343 -16.34 469 40.63" stroke="url(#aqua)" opacity="0.32"/>
+      <path d="M-15 170 C141 218.37 173 125.78 257 99.27 S343 -12.83 469 38.68" stroke="url(#aqua)" opacity="0.28"/>
+      <path d="M-15 172 C141 216.46 173 130.12 257 101.07 S343 -9.32 469 36.73" stroke="url(#aqua)" opacity="0.25"/>
+      <path d="M-15 174 C141 214.56 173 134.46 257 102.88 S343 -5.8 469 34.78" stroke="url(#aqua)" opacity="0.23"/>
+      <path d="M-15 176 C141 212.66 173 138.8 257 104.68 S343 -2.29 469 32.83" stroke="url(#aqua)" opacity="0.21"/>
+      <use xlink:href="#r1-18" stroke="url(#aqua)" stroke-width="1.03" opacity=".85"/>
+      <path d="M-15 180 C141 208.85 173 147.49 257 108.29 S343 4.73 469 28.93" stroke="url(#aqua)" opacity="0.18"/>
+      <path d="M-15 182 C141 206.95 173 151.83 257 110.1 S343 8.24 469 26.98" stroke="url(#aqua)" opacity="0.17"/>
+      <path d="M-15 184 C141 205.05 173 156.17 257 111.9 S343 11.76 469 25.02" stroke="url(#aqua)" opacity="0.17"/>
+      <path d="M-15 186 C141 203.15 173 160.51 257 113.71 S343 15.27 469 23.07" stroke="url(#aqua)" opacity="0.18"/>
+      <path d="M-15 188 C141 201.24 173 164.85 257 115.51 S343 18.78 469 21.12" stroke="url(#aqua)" opacity="0.19"/>
+      <path d="M-15 190 C141 199.34 173 169.2 257 117.32 S343 22.29 469 19.17" stroke="url(#aqua)" opacity="0.2"/>
+      <path d="M-15 192 C141 197.44 173 173.54 257 119.12 S343 25.8 469 17.22" stroke="url(#aqua)" opacity="0.23"/>
+      <path d="M-15 194 C141 195.54 173 177.88 257 120.93 S343 29.32 469 15.27" stroke="url(#aqua)" opacity="0.25"/>
+      <path d="M-15 196 C141 193.63 173 182.22 257 122.73 S343 32.83 469 13.32" stroke="url(#aqua)" opacity="0.28"/>
+      <path d="M-15 198 C141 191.73 173 186.56 257 124.54 S343 36.34 469 11.37" stroke="url(#aqua)" opacity="0.32"/>
+      <path d="M-15 200 C141 189.83 173 190.9 257 126.34 S343 39.85 469 9.41" stroke="url(#aqua)" opacity="0.35"/>
+      <path d="M-15 202 C141 187.93 173 195.24 257 128.15 S343 43.37 469 7.46" stroke="url(#aqua)" opacity="0.39"/>
+      <path d="M-15 204 C141 186.02 173 199.59 257 129.95 S343 46.88 469 5.51" stroke="url(#aqua)" opacity="0.43"/>
+      <path d="M-15 206 C141 184.12 173 203.93 257 131.76 S343 50.39 469 3.56" stroke="url(#aqua)" opacity="0.47"/>
+      <path d="M-15 208 C141 182.22 173 208.27 257 133.56 S343 53.9 469 1.61" stroke="url(#aqua)" opacity="0.5"/>
+      <path d="M-15 210 C141 180.32 173 212.61 257 135.37 S343 57.41 469 -0.34" stroke="url(#aqua)" opacity="0.54"/>
+      <path d="M-15 212 C141 178.41 173 216.95 257 137.17 S343 60.93 469 -2.29" stroke="url(#aqua)" opacity="0.57"/>
+      <path d="M-15 214 C141 176.51 173 221.29 257 138.98 S343 64.44 469 -4.24" stroke="url(#aqua)" opacity="0.6"/>
+      <path d="M-15 216 C141 174.61 173 225.63 257 140.78 S343 67.95 469 -6.2" stroke="url(#aqua)" opacity="0.62"/>
+      <path d="M-15 218 C141 172.71 173 229.98 257 142.59 S343 71.46 469 -8.15" stroke="url(#aqua)" opacity="0.64"/>
+      <path d="M-15 220 C141 170.8 173 234.32 257 144.39 S343 74.98 469 -10.1" stroke="url(#aqua)" opacity="0.66"/>
+      <path d="M-15 222 C141 168.9 173 238.66 257 146.2 S343 78.49 469 -12.05" stroke="url(#aqua)" opacity="0.67"/>
+      <use xlink:href="#r1-41" stroke="url(#aqua)" stroke-width="1.03" opacity=".85"/>
+    <g stroke="#acdfff" style="--period:6s;--phase:-0.72s">
+      <use xlink:href="#r0-0" class="trail" stroke-width="1.26" stroke-dasharray="88 1100" stroke-dashoffset="-32" opacity=".65"/>
+      <g class="beam" stroke-dasharray=".05 1100" stroke-dashoffset="-120">
+        <use xlink:href="#r0-0" stroke-width="13.69" opacity=".09"/>
+        <use xlink:href="#r0-0" stroke-width="6.66" opacity=".25"/>
+        <use xlink:href="#r0-0" stroke-width="3.7"/>
+      </g>
+    </g>
+    <g stroke="#acdfff" style="--period:7.76s;--phase:-3.38s">
+      <use xlink:href="#r0-18" class="trail" stroke-width="1.26" stroke-dasharray="88 1100" stroke-dashoffset="-348" opacity=".65"/>
+      <g class="beam" stroke-dasharray=".05 1100" stroke-dashoffset="-436">
+        <use xlink:href="#r0-18" stroke-width="13.69" opacity=".09"/>
+        <use xlink:href="#r0-18" stroke-width="6.66" opacity=".25"/>
+        <use xlink:href="#r0-18" stroke-width="3.7"/>
+      </g>
+    </g>
+    <g stroke="#acdfff" style="--period:10s;--phase:-8.4s">
+      <use xlink:href="#r0-41" class="trail" stroke-width="1.26" stroke-dasharray="88 1100" stroke-dashoffset="-752" opacity=".65"/>
+      <g class="beam" stroke-dasharray=".05 1100" stroke-dashoffset="-840">
+        <use xlink:href="#r0-41" stroke-width="13.69" opacity=".09"/>
+        <use xlink:href="#r0-41" stroke-width="6.66" opacity=".25"/>
+        <use xlink:href="#r0-41" stroke-width="3.7"/>
+      </g>
+    </g>
+    <g stroke="#baffe4" style="--period:7.5s;--phase:-1.88s">
+      <use xlink:href="#r1-0" class="trail" stroke-width="1.26" stroke-dasharray="88 1100" stroke-dashoffset="-162" opacity=".65"/>
+      <g class="beam" stroke-dasharray=".05 1100" stroke-dashoffset="-250">
+        <use xlink:href="#r1-0" stroke-width="13.69" opacity=".09"/>
+        <use xlink:href="#r1-0" stroke-width="6.66" opacity=".25"/>
+        <use xlink:href="#r1-0" stroke-width="3.7"/>
+      </g>
+    </g>
+    <g stroke="#baffe4" style="--period:9.26s;--phase:-5.24s">
+      <use xlink:href="#r1-18" class="trail" stroke-width="1.26" stroke-dasharray="88 1100" stroke-dashoffset="-478" opacity=".65"/>
+      <g class="beam" stroke-dasharray=".05 1100" stroke-dashoffset="-566">
+        <use xlink:href="#r1-18" stroke-width="13.69" opacity=".09"/>
+        <use xlink:href="#r1-18" stroke-width="6.66" opacity=".25"/>
+        <use xlink:href="#r1-18" stroke-width="3.7"/>
+      </g>
+    </g>
+    <g stroke="#baffe4" style="--period:11.5s;--phase:-11.15s">
+      <use xlink:href="#r1-41" class="trail" stroke-width="1.26" stroke-dasharray="88 1100" stroke-dashoffset="-882" opacity=".65"/>
+      <g class="beam" stroke-dasharray=".05 1100" stroke-dashoffset="-970">
+        <use xlink:href="#r1-41" stroke-width="13.69" opacity=".09"/>
+        <use xlink:href="#r1-41" stroke-width="6.66" opacity=".25"/>
+        <use xlink:href="#r1-41" stroke-width="3.7"/>
+      </g>
+    </g>
+    </g>
+    </g>
+    <path stroke="#bdffff" opacity=".5" d="M668 23h11m-5.5-5.5v11 M668 181h11m-5.5-5.5v11"/>
+  </g>
+  <g transform="translate(37 51)">
+    <g fill="#7be7d4">
+      <g class="pin" fill="none" stroke="#7be7d4" stroke-width="1.45">
+        <path d="M12.4 6.2c0 3.9-5.4 8.4-5.4 8.4S1.6 10.1 1.6 6.2a5.4 5.4 0 1 1 10.8 0Z"/>
+        <circle cx="7" cy="6" r="1.9"/>
+      </g>
+      <text x="20" y="12" class="place">BELO HORIZONTE, BR</text>
+    </g>
+    <text y="65" class="name" fill="#f4f8fa">Gabriel Abi-Acl</text>
+    <text y="99" class="role" fill="#b6d2db">Sistemas agênticos e automação</text>
+  </g>
+</svg>

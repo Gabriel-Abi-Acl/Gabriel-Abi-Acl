@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="710" height="346" viewBox="-5 0 355 173" role="img" aria-labelledby="title">
+  <title id="title">Conhecer o VAI na Outsmart</title>
+  <style>
+    text { font-family: "Segoe UI", Arial, sans-serif; font-weight: 600 }
+    .link { color: #0969da; font-size: 15px }
+    .mini { display: none }
+    @media (prefers-color-scheme: dark) { .link { color: #58a6ff } }
+    @media (max-width: 255px) {
+      .wide { display: none }
+      .mini { display: inline; font-size: 25px }
+      .product { transform: translate(-35px,-13.7px) scale(1.2) }
+    }
+
+  </style>
+  <defs>
+    <clipPath id="canvas"><rect width="350" height="137" rx="8"/></clipPath>
+    <path id="arrow" d="M3 13L13 3 M4 3h9v9" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" fill="none"/>
+    <radialGradient id="g0" cx="0" cy="0" r="1" gradientTransform="translate(0.03 0.1) scale(0.66 0.726)"><stop stop-color="#d5edf5" stop-opacity="1"/><stop offset="1" stop-color="#d5edf5" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g1" cx="0" cy="0" r="1" gradientTransform="translate(1 1) scale(0.67 0.804)"><stop stop-color="#bbdff1" stop-opacity="1"/><stop offset="1" stop-color="#bbdff1" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g clip-path="url(#canvas)">
+    <rect width="350" height="137" fill="#f6fbff"/>
+    <rect width="350" height="137" fill="url(#g0)"/>
+    <rect width="350" height="137" fill="url(#g1)"/>
+    <g fill="none" stroke="#3597ac" stroke-width=".54" stroke-opacity=".21">
+      <path d="M-10 51 Q50 -5 93 -15 T257 -28"/>
+      <path d="M-10 53.6 Q50 -3.5 93 -13 T257 -28"/>
+      <path d="M-10 56.2 Q50 -2 93 -11 T257 -28"/>
+      <path d="M-10 58.8 Q50 -0.5 93 -9 T257 -28"/>
+      <path d="M-10 61.4 Q50 1 93 -7 T257 -28"/>
+      <path d="M-10 64 Q50 2.5 93 -5 T257 -28"/>
+      <path d="M-10 66.6 Q50 4 93 -3 T257 -28"/>
+      <path d="M-10 69.2 Q50 5.5 93 -1 T257 -28"/>
+      <path d="M-10 71.8 Q50 7 93 1 T257 -28"/>
+      <path d="M-10 74.4 Q50 8.5 93 3 T257 -28"/>
+      <path d="M-10 77 Q50 10 93 5 T257 -28"/>
+      <path d="M-10 79.6 Q50 11.5 93 7 T257 -28"/>
+      <path d="M-10 82.2 Q50 13 93 9 T257 -28"/>
+      <path d="M-10 84.8 Q50 14.5 93 11 T257 -28"/>
+      <path d="M-10 87.4 Q50 16 93 13 T257 -28"/>
+      <path d="M-10 90 Q50 17.5 93 15 T257 -28"/>
+      <path d="M-10 92.6 Q50 19 93 17 T257 -28"/>
+      <path d="M-10 95.2 Q50 20.5 93 19 T257 -28"/>
+    </g>
+    <g fill="none" stroke="#2185ac" stroke-width=".57" stroke-opacity=".29">
+      <path d="M66 153 C127 119 159 100 224 108 S296 71 370 29"/>
+      <path d="M66 153 C127 123 159 102 224 110.8 S296 79 370 32.5"/>
+      <path d="M66 153 C127 127 159 104 224 113.6 S296 87 370 36"/>
+      <path d="M66 153 C127 131 159 106 224 116.4 S296 95 370 39.5"/>
+      <path d="M66 153 C127 135 159 108 224 119.2 S296 103 370 43"/>
+      <path d="M66 153 C127 139 159 110 224 122 S296 111 370 46.5"/>
+      <path d="M66 153 C127 143 159 112 224 124.8 S296 119 370 50"/>
+      <path d="M66 153 C127 147 159 114 224 127.6 S296 127 370 53.5"/>
+      <path d="M66 153 C127 151 159 116 224 130.4 S296 135 370 57"/>
+      <path d="M66 153 C127 155 159 118 224 133.2 S296 143 370 60.5"/>
+      <path d="M66 153 C127 159 159 120 224 136 S296 151 370 64"/>
+      <path d="M66 153 C127 163 159 122 224 138.8 S296 159 370 67.5"/>
+      <path d="M66 153 C127 167 159 124 224 141.6 S296 167 370 71"/>
+      <path d="M66 153 C127 171 159 126 224 144.4 S296 175 370 74.5"/>
+      <path d="M66 153 C127 175 159 128 224 147.2 S296 183 370 78"/>
+      <path d="M66 153 C127 179 159 130 224 150 S296 191 370 81.5"/>
+      <path d="M66 153 C127 183 159 132 224 152.8 S296 199 370 85"/>
+      <path d="M66 153 C127 187 159 134 224 155.6 S296 207 370 88.5"/>
+    </g>
+    <g class="product">
+      <image xlink:href="data:image/png;base64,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" x="80" y="49.84" width="190" height="37.33"/>
+    </g>
+    <rect x=".5" y=".5" width="349" height="136" rx="7.5" fill="none" stroke="#294569" stroke-opacity=".12"/>
+  </g>
+  <g class="link" fill="currentColor">
+    <g class="wide">
+      <text x="1" y="161" textLength="198" lengthAdjust="spacingAndGlyphs">Conhecer o VAI na Outsmart</text>
+      <use xlink:href="#arrow" x="204" y="148"/>
+    </g>
+    <g class="mini">
+      <text x="1" y="165" textLength="204" lengthAdjust="spacingAndGlyphs">VAI na Outsmart</text>
+      <use xlink:href="#arrow" transform="translate(211 145) scale(1.52)"/>
+    </g>
+  </g>
+</svg>

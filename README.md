@@ -1,55 +1,47 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gabriel-Abi-Acl/Gabriel-Abi-Acl/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gabriel-Abi-Acl/Gabriel-Abi-Acl/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man percorrendo o gráfico de contribuições" src="https://raw.githubusercontent.com/Gabriel-Abi-Acl/Gabriel-Abi-Acl/output/pacman-contribution-graph.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Gabriel-Abi-Acl/Gabriel-Abi-Acl/main/assets/gabriel-abi-acl.svg#static">
+  <img src="./assets/gabriel-abi-acl.svg" width="100%" alt="Gabriel Abi-Acl · Sistemas agênticos e automação · Belo Horizonte, BR">
 </picture>
 
-# Gabriel Abi-Acl
+Na **Outsmart**, lidero o desenvolvimento do **VAI**, agente comercial que atende pelo WhatsApp. Defino como ele organiza tarefas, mantém o contexto da conversa e atualiza o CRM. Também desenvolvo a interface do Monitor, onde a equipe acompanha as decisões do agente.
 
-**Desenvolvedor focado em IA e automação de processos** · Dev e Gestor de Projetos na Outsmart · Belo Horizonte, MG
+<p align="center">
+  <a href="https://monitor.outzap.app/login"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Gabriel-Abi-Acl/Gabriel-Abi-Acl/main/assets/monitor-vai.svg#static">
+    <img src="./assets/monitor-vai.svg" width="49%" alt="Monitor VAI · Ver abertura animada">
+  </picture></a>
+  <a href="https://outsmart.com.br/vai"><img src="./assets/outsmart.svg" width="49%" alt="Conhecer o VAI na Outsmart"></a>
+</p>
 
-## Sobre
+## Como um agente lida com uma mudança de plano?
 
-Construo agentes de IA e automações que conectam WhatsApp, CRM e sistemas de gestão. Na Outsmart, desde 2024, trabalho com desenvolvimento e gestão de projetos e, nesse período, tive contato com diversos tipos de projetos e infraestruturas, o que ampliou meu conhecimento técnico. Formando no Cotemig em 2026.
+> Exemplo de conversa
+>
+> “Vamos marcar para quinta às 15h?”<br>
+> “Melhor na sexta, no mesmo horário.”
 
-## Experiência
+O agente precisa manter o horário das 15h e consultar a disponibilidade de sexta. Se a agenda demorar a responder, como evitar que uma nova tentativa crie duas reuniões? É esse tipo de problema que estudo nos meus projetos em Python.
 
-**Outsmart** — Desenvolvedor e Gestor de Projetos · desde 2024
+| Estudo | Pergunta de pesquisa |
+| :--- | :--- |
+| [agent-memory-study](https://github.com/Gabriel-Abi-Acl/agent-memory-study) | Que estratégia preserva os fatos importantes da conversa? |
+| [tool-calling-study](https://github.com/Gabriel-Abi-Acl/tool-calling-study) | Como escolher a ferramenta certa e passar os dados corretos? |
+| [eval-harness](https://github.com/Gabriel-Abi-Acl/eval-harness) | Como comparar duas versões do agente nos mesmos casos? |
 
-- **[VAI](https://www.outsmart.com.br/vai)** — desenvolvimento do VAI, agente de IA para vendas no WhatsApp integrado ao CRM. Atende pelo WhatsApp Cloud API oficial e pela Evolution API, orquestra LLMs com guardrails e registra o resultado de cada conversa no Zoho CRM.
-- **Painel de controle do VAI** — painel multi-tenant para acompanhar conversas e configurar os agentes, com prompts por perfil de SDR e o VAI Chat, assistente que executa ações no próprio painel (cadastros, prospecções e agendamentos).
-- **Integrações** — conexão de CRM, ERPs e sistemas de gestão via API, incluindo sincronização de catálogo, estoque e pedidos.
-- **Gestão de projetos** — atuação junto ao time em todo o ciclo dos projetos: levantamento de requisitos, integração, desenvolvimento, entrega e acompanhamento.
+<details>
+<summary><strong>Trajetória, formação e tecnologias</strong></summary>
 
-## O que faço
+**Desenvolvimento e gestão de projetos · Outsmart**<br>
+Em 2024, aos 15 anos, comecei a estudar Deluge e Python por conta própria. Entrei na Outsmart como jovem aprendiz, passei pelo estágio e fui efetivado. Hoje conduzo projetos de IA e integração, dos requisitos à implantação.
 
-- Agentes de IA refinados
-- Integrações com CRM, ERPs e sistemas de gestão via API
-- Automação de processos comerciais e operacionais
-- APIs e back-end em Python com FastAPI
-- Monitoramento e correção automatizada de erros com agentes
-- Geração automatizada de conteúdo e vídeo com IA
-- Segurança da informação aplicada a produtos de software
-- Front-end com Vue.js, React e Next.js
-- Gestão de projetos: requisitos, desenvolvimento, entrega e acompanhamento
+**COTEMIG · desde 2025**<br>
+Recebi cinco reconhecimentos [The Best of the Class](https://cotemig.com.br/blog/the-best-of-the-class-premiacao-reconhece-os-alunos-destaque-do-cotemig) por desempenho acadêmico.
 
-## Stack
+**Tecnologias**<br>
+Python, FastAPI, TypeScript, Vue.js, PostgreSQL, Redis, Docker e Dokploy.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white)
-![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=white) ![Next](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![WhatsApp](https://img.shields.io/badge/WhatsApp_Cloud_API-25D366?style=flat-square&logo=whatsapp&logoColor=white) ![Zoho](https://img.shields.io/badge/Zoho_CRM-E42527?style=flat-square&logo=zoho&logoColor=white)
+</details>
 
-## Projetos em destaque
+---
 
-| Projeto | Descrição |
-| --- | --- |
-| [VAI](https://www.outsmart.com.br/vai) | Agente de IA para vendas no WhatsApp, integrado ao CRM |
-| [cursor-md](https://github.com/Gabriel-Abi-Acl/cursor-md) | Repositório de skills para o Cursor que visa extrair o máximo da ferramenta por meio de um ecossistema robusto de pensamento e agentes de desenvolvimento |
-| [Portifolio](https://github.com/Gabriel-Abi-Acl/Portifolio) | Portfólio pessoal em construção (Next.js, TypeScript, Tailwind CSS, chat com Gemini) |
-
-Novos projetos serão adicionados em breve.
-
-## Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-abi-acl-260966366/)
+[<img src="./assets/linkedin.svg" width="16" height="16" alt=""> LinkedIn](https://www.linkedin.com/in/gabriel-abi-acl-260966366/) &nbsp;·&nbsp; [Todos os repositórios](https://github.com/Gabriel-Abi-Acl?tab=repositories)
