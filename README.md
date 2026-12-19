@@ -13,20 +13,24 @@ Na **Outsmart**, lidero o desenvolvimento do **VAI**, agente comercial que atend
   <a href="https://outsmart.com.br/vai"><img src="./assets/outsmart.svg" width="49%" alt="Conhecer o VAI na Outsmart"></a>
 </p>
 
-## Como um agente lida com uma mudança de plano?
+## Estudos interativos de agentes em Python
+
+### [Reagendamento sem duplicatas ↗](https://gabriel-abi-acl.github.io/eval-harness/)
 
 > Exemplo de conversa
 >
 > “Vamos marcar para quinta às 15h?”<br>
 > “Melhor na sexta, no mesmo horário.”
 
-O agente precisa manter o horário das 15h e consultar a disponibilidade de sexta. Se a agenda demorar a responder, como evitar que uma nova tentativa crie duas reuniões? É esse tipo de problema que estudo nos meus projetos em Python.
+Se a agenda salva o evento e a confirmação se perde, o que acontece quando o agente tenta de novo? Compare seis cenários e veja por que contar apenas as reuniões pode esconder uma gravação duplicada.
 
-| Estudo | Pergunta de pesquisa |
-| :--- | :--- |
-| [agent-memory-study](https://github.com/Gabriel-Abi-Acl/agent-memory-study) | Que estratégia preserva os fatos importantes da conversa? |
-| [tool-calling-study](https://github.com/Gabriel-Abi-Acl/tool-calling-study) | Como escolher a ferramenta certa e passar os dados corretos? |
-| [eval-harness](https://github.com/Gabriel-Abi-Acl/eval-harness) | Como comparar duas versões do agente nos mesmos casos? |
+[Memória](https://github.com/Gabriel-Abi-Acl/agent-memory-study) · [Ferramentas](https://github.com/Gabriel-Abi-Acl/tool-calling-study) · [Avaliação](https://github.com/Gabriel-Abi-Acl/eval-harness)
+
+### [Busca com evidências ↗](https://gabriel-abi-acl.github.io/eval-harness/busca/)
+
+Uma frase cortada ao meio pode deixar uma regra de empréstimo incompleta. Experimente 48 perguntas, mude o corte e a ordem dos trechos e inspecione as fontes que chegariam ao modelo.
+
+[Divisão de documentos](https://github.com/Gabriel-Abi-Acl/chunking-study) · [Reordenação](https://github.com/Gabriel-Abi-Acl/reranking-study) · [Contexto para RAG](https://github.com/Gabriel-Abi-Acl/rag-study)
 
 <details>
 <summary><strong>Trajetória, formação e tecnologias</strong></summary>
